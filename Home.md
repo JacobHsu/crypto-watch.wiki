@@ -1,4 +1,4 @@
-震盪指標
+
 
 
 CCI(Commodity Channel Index) 順勢指標 識別超買和超賣  計算股票當前價格與平均價格之間的差距  
@@ -7,4 +7,6 @@ CCI(Commodity Channel Index) 順勢指標 識別超買和超賣  計算股票當
 DMI 看多空趨勢力道  OBV 看資金買賣力道  
 
 DMI (Directional Movement Index)，趨向指標或動向指標，用來評估市場趨勢和買賣市場強度。  
-OBV (On Balance Volume)，能量潮指標。它是一種結合「成交量」與「價格」的技術分析工具，用來評估市場買賣雙方的力道。
+OBV (On Balance Volume)，能量潮指標。是一種結合「成交量」與「價格」的技術分析工具，用來評估市場買賣雙方的力道。
+
+VWMA (Volume Weighted Moving Average) 是一種將成交量作為權重的移動平均線指標。 
