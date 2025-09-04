@@ -1,4 +1,7 @@
 
+## Tradingview [Advanced Real-Time Chart](https://www.tradingview.com/widget-docs/widgets/charts/advanced-chart/)
+
+ADL（Accumulation Distribution Line）[騰落指標(ADL)](https://tw.tradingview.com/support/solutions/43000501770/)  價格和成交量   
 
 
 CCI(Commodity Channel Index) 順勢指標 識別超買和超賣  計算股票當前價格與平均價格之間的差距  
