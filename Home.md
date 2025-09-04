@@ -5,7 +5,9 @@ ADL (Accumulation Distribution Line) [騰落指標(ADL)](https://tw.tradingview.
 [Advance/Decline Line](https://tw.tradingview.com/support/solutions/43000589092/)  市場狀況 多少股票漲跌  
 Advance/Decline Ratio [漲/跌比率](https://tw.tradingview.com/support/solutions/43000589093/) 市場狀況 上漲的股票數量除以下跌的股票數量  
 
-Arnaud Legoux Moving Average [阿諾勒古移動均線](https://tw.tradingview.com/support/solutions/43000594683/) 高斯分佈 移動平均線  
+ALMA Arnaud Legoux Moving Average [阿諾勒古移動均線](https://tw.tradingview.com/support/solutions/43000594683/) 高斯分佈 移動平均線  
+Aroon [阿隆指標](https://tw.tradingview.com/support/solutions/43000501801/)  識別震盪走勢  
+
 
 CCI(Commodity Channel Index) 順勢指標 識別超買和超賣  計算股票當前價格與平均價格之間的差距  
 典型的CCI(20) 從該期間的每個典型價格（TP）減去最近的20日簡單移動平均值。
