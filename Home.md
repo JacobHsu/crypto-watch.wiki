@@ -18,3 +18,9 @@ DMI (Directional Movement Index)，趨向指標或動向指標，用來評估市
 OBV (On Balance Volume)，能量潮指標。是一種結合「成交量」與「價格」的技術分析工具，用來評估市場買賣雙方的力道。
 
 VWMA (Volume Weighted Moving Average) 是一種將成交量作為權重的移動平均線指標。 
+
+
+## References
+
+tradersunion [Bitcoin Price Prediction](https://tradersunion.com/currencies/forecast/btc-usd/daily-and-weekly/)  
+[Kronos-demo](https://shiyu-coder.github.io/Kronos-demo/) BTC/USDT Forecast 
